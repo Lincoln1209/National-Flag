@@ -1,0 +1,32 @@
+.bangladesh{
+	border: 2px solid black;
+	height: 60px;
+	width: 100px;
+	background-color: green;
+    margin: 0px 60px;
+	position: relative;
+}
+.stick{
+    border: 2px solid black;
+    height: 200px;
+    width: 10px;
+    background-color: yellow;
+    position: absolute;
+    margin: -2px -15px;
+}
+.bar{
+    border: 2px solid black;
+    height: 20px;
+    width: 50px;
+    background-color: gray;
+    position: absolute;
+    margin: 200px -35px;
+}
+.circle{
+	height: 50px;
+	width: 50px;
+	border-radius: 50px;
+	background-color: red;
+	position: absolute;
+	margin: 5px 25px;
+}
